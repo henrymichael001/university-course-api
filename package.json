@@ -1,0 +1,28 @@
+{
+  "name": "university-course-api",
+  "version": "1.0.0",
+  "description": "Smart University Course Registration & Prerequisite Audit API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [],
+  "author": "Henry Michael",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.5",
+    "express": "^5.3.0",
+    "express-validator": "^7.0.1",
+    "groq-sdk": "^0.3.0",
+    "jsonwebtoken": "^9.0.2",
+    "mysql2": "^3.9.2",
+    "nodemailer": "^6.10.1",
+    "sequelize": "^6.37.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
